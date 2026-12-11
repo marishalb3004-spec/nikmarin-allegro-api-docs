@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index,follow">
+    <title>NikMarin — informacje o aplikacji Allegro API</title>
+    <style>
+      :root { color-scheme: light; --ink: #20252b; --muted: #58616d; --line: #dde2e8; --accent: #125c8a; --paper: #fff; --page: #f4f7f9; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      main { width: min(760px, calc(100% - 32px)); margin: 48px auto; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: clamp(24px, 5vw, 48px); box-shadow: 0 10px 32px rgb(33 48 63 / 7%); }
+      h1 { margin: 0 0 6px; font-size: clamp(28px, 5vw, 42px); line-height: 1.15; }
+      h2 { margin-top: 36px; font-size: 20px; }
+      p, li { color: var(--muted); }
+      .lead { margin: 0; font-size: 18px; }
+      .tag { display: inline-block; margin: 18px 0 2px; padding: 5px 10px; border-radius: 999px; color: #075a39; background: #e6f5ed; font-weight: 700; font-size: 14px; }
+      code { padding: 2px 5px; border-radius: 4px; background: #eef2f5; color: #1d3f56; overflow-wrap: anywhere; }
+      footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>NikMarin</h1>
+      <p class="lead">Informacje o aplikacji korzystającej z Allegro REST API.</p>
+      <p class="tag">Dostęp wyłącznie do odczytu</p>
+
+      <h2>Cel aplikacji</h2>
+      <p>NikMarin to aplikacja używana na własne potrzeby do odczytu danych własnych ofert Allegro. Ułatwia przygotowanie danych katalogowych, takich jak nazwy, opisy, zdjęcia, parametry, dostępność i ceny.</p>
+
+      <h2>Zakres dostępu</h2>
+      <p>Aplikacja korzysta wyłącznie z zakresu <code>allegro:api:sale:offers:read</code>. Nie tworzy, nie edytuje, nie publikuje, nie wznawia ani nie kończy ofert Allegro.</p>
+
+      <h2>Dane i bezpieczeństwo</h2>
+      <p>Dostęp jest udzielany przez właściciela konta Allegro w procesie autoryzacji. Dane uwierzytelniające, tokeny dostępu i inne poufne informacje nie są publikowane na tej stronie ani udostępniane osobom trzecim.</p>
+
+      <h2>Identyfikacja User-Agent</h2>
+      <p>Oficjalny identyfikator aplikacji ma format zgodny z wymaganiami Allegro:</p>
+      <p><code>NikMarin/1.0.0 (+https://marishalb3004-spec.github.io/nikmarin-allegro-api-docs/)</code></p>
+      <p>Strona informacyjna aplikacji jest dostępna pod adresem <a href="https://marishalb3004-spec.github.io/nikmarin-allegro-api-docs/">https://marishalb3004-spec.github.io/nikmarin-allegro-api-docs/</a>.</p>
+
+      <h2>Kontakt</h2>
+      <p>W sprawach dotyczących działania aplikacji należy skorzystać z kanału kontaktowego wskazanego przez właściciela aplikacji w Allegro Developer Apps.</p>
+
+      <footer>Wersja informacji: 1.0.0</footer>
+    </main>
+  </body>
+</html>
